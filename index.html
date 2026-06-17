@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>To do list</title>
+        <!-- Links -->
+        <link rel="stylesheet" href="./style/style.css" />
+    </head>
+    <body>
+        <div class="wrap">
+            <div class="container row">
+                <!-- USER INFO -->
+                <div class="user-info row">
+                    <div class="user-photo">
+                        <img src="./images/user-image.png" alt="User-photo" />
+                    </div>
+                    <div class="user-text">
+                        <h2 class="user-name" id="userName">Hi, User Name</h2>
+                        <p>Live everyday with ease!</p>
+                    </div>
+                </div>
+                <!-- DATE -->
+                <div class="today-info row">
+                    <div class="date row">
+                        <span class="time" id="time">Hh:Mm</span>
+                        <span class="full-day" id="full-day">Dd Mmm, Yyyy</span>
+                    </div>
+                    <div class="weather">
+                        <p class="today-text">
+                            Experience the Future of Touch.
+                            Soft, modern, and irresistibly tangible design
+                        </p>
+                    </div>
+                </div>
+                <!-- FORM -->
+                <form action="" class="form-create row" id="form-create">
+                    <input
+                        type="text"
+                        class="input-create"
+                        id="input-create"
+                        placeholder="Enter your task..."
+                    />
+                    <button type="submit">OK</button>
+                </form>
+                <!-- CATEGORIES -->
+                <div class="categories row" id="categories">
+                    <div class="ctg-item all-ctg row active" id="all-ctg">
+                        <img src="./images/all.png" alt="" />
+                        <h4>All</h4>
+                        <span class="ctg-count" id="all-count">0</span>
+                    </div>
+                    <div class="ctg-item tasks-ctg row" id="tasks-ctg">
+                        <img src="./images/tasks.png" alt="" />
+                        <h4>Tasks</h4>
+                        <span class="ctg-count" id="tasks-count">0</span>
+                    </div>
+                    <div class="ctg-item done-ctg row" id="done-ctg">
+                        <img src="./images/done.png" alt="" />
+                        <h4>Done</h4>
+                        <span class="ctg-count" id="done-count">0</span>
+                    </div>
+                    <div class="ctg-item del-ctg row" id="del-ctg">
+                        <img src="./images/deleted.png" alt="" />
+                        <h4>Deleted</h4>
+                        <span class="ctg-count" id="del-count">0</span>
+                    </div>
+                </div>
+                <!-- TASK LIST -->
+                <ul class="list-group row" id="list-group"></ul>
+                <!-- MODAL -->
+                <div class="modal hidden" id="modal">
+                    <div class="modal-header row">
+                        <h4>Change your todo</h4>
+                        <img id="close-btn" src="./images/close.svg" alt="" />
+                    </div>
+                    <div class="modal-body">
+                        <form action="" class="form-edit row" id="form-edit">
+                            <input
+                                type="text"
+                                class="input-create"
+                                id="input-create"
+                                placeholder="Enter your task..."
+                            />
+                            <button class="save-chage-btn">OK</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- OVERLAY -->
+        <div class="overlay hidden" id="overlay"></div>
+        <!-- JS link -->
+        <script src="./js/script.js"></script>
+    </body>
+</html>
